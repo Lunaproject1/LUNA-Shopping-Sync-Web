@@ -12,3 +12,7 @@ Validation: node tests/notes-clock-calendar-0158.cjs, Chromium158/Playwright loc
 Checklist reviewed: source/version/scope/syntax/runtime PASS; storage/eventTime/serializer roundtrip/offline PASS; authentication separate token/request/mocked events PASS. Real OAuth/account chooser/tablet pointer interaction/Google two-device/cross-tab data sync/401/popup_closed/expiry/security wipe/full editor suite NOT RUN (unrelated or device-only); no claim SAFE. Existing task/editor/cloud data schema and Emergency Wipe unchanged. TEST, owner acceptance pending. Rollback baseline f58f42f; no migration/clearing. Event clock saved values remain literal strings, not auto-corrected. Do not clear storage or reinstall.
 
 Training team profile request remains pending; no Training or Field code/data changed by this Notes update. Publication authorized under standing requested-change policy; read-back/deploy checkpoint follows in Linear.
+
+
+## Publication verified —16-12-2026
+PR31 merged: 1cb667ab8022ed0458f5f325834af1d5e55b1e42; implementation d6603ba2348aabd71c5d56de9c2d89b1e6b4f0d4. Notes URL HTTP200/SHA256 identical to tested bytes. Three uploaded blobs verified, two focused scenarios PASS, scope check preserves unrelated functions and shared worker. Actual Calendar authorization/account selection and physical Android acceptance pending; TEST not SAFE. TUG-93 implemented/published; TUG-94 remains pending real account validation. Training team profile remains pending. https://lunaproject1.github.io/LUNA-Shopping-Sync-Web/notes-v013.html
